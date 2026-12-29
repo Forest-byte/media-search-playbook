@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+
+# Local secrets / machine-specific files
+.env
+config.toml
+
+# Generated search outputs
+data/

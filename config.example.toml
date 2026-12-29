@@ -1,0 +1,14 @@
+# Optional local configuration. Copy this file to `config.toml` (gitignored)
+# or set the equivalent environment variables.
+#
+# rule34.xxx requires user_id + api_key. Get them from:
+#   https://rule34.xxx/index.php?page=account&s=options
+[rule34]
+user_id = ""
+api_key = ""
+
+# e621 works anonymously with a descriptive User-Agent. Fill these to use
+# an account (raises rate limits and lets you access account-only fields).
+[e621]
+username = ""
+api_key = ""
