@@ -32,13 +32,13 @@ After installing, the skill appears in the catalog as `media-search-playbook`.
 
 ```powershell
 # example (Windows)
-git clone <repository-url> "$env:USERPROFILE\.dsh\skills\media-search-playbook"
+git clone https://github.com/Forest-byte/media-search-playbook "$env:USERPROFILE\.dsh\skills\media-search-playbook"
 ```
 
 ### Standalone CLI
 
 ```bash
-git clone <repository-url> media-search-playbook
+git clone https://github.com/Forest-byte/media-search-playbook
 cd media-search-playbook
 python video_radar.py "furina hilichurl" --limit 15 --exclude-ai
 ```
